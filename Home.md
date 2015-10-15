@@ -20,5 +20,3 @@ Our product will make change inside Communities easier and possibly more far-rea
 
 
 ***
-_4MIEIC05.C_ 
-_Team Owl_
