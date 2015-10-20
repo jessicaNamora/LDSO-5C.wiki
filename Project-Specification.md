@@ -26,17 +26,25 @@ The project will be developed in the client’s own website, made in Wordpress, 
 ***
 
 ### Technological Architecture
+
 For the implementation of this project, since it will have to be integrated in the client’s system (Wordpress) and communicate with another platform (Salesforce) for database purposes, we will use the same technologies as these systems: 
 
 * PHP for general business logic and communication with Salesforce’s API. 
 * HTML5 and CSS3 for their increased capabilities in terms of accessibility, browser compatibility and user forms interface and validation. 
 
-### Logical architecture
+### Logical Architecture
 
 Our business logic is divided into three main modules. The first one: **Registration**, where we create the teams, the projects, define the leaders and select their skills. Then we have the **Team Management** module, here we can send invitations to other users to join the team, promote a team member to team leader or remove some member of the team. The last module, **Report**, is responsable for treating the information collected by the inumerous reports sent by the several teams, to be sent to the weaver (administrator). This way, he can be informed with the evolution of multiple projects, in a unified and practical manner.
 
+### Refrences
+
+* Salesforce Website - http://www.salesforce.com
+* TimeBank Mahoning Watershed - http://tbmw.org
+* Ioby - https://www.ioby.org
+
 ### Project Team
-Group - 5C
+_Group - 5C_
+
 * Jéssica Namora - Scrum Master
 * Sara Silva - Surrogate Product Owner
 * Sara Paiva
