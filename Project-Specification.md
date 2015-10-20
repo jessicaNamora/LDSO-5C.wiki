@@ -1,6 +1,5 @@
 # Coding for Social Impact
 ## _Time 4 Cultural Innovation_ - LDSO Project
-***
 
 ### Product Vision
 **Who's it for?**
@@ -15,12 +14,24 @@ The “Time 4 Cultural Innovation” is a product of social intervention that ai
 
 The emphasis is given to the creation of a Safe harbor to projects, with no compulsory deadlines, or other obligations. That means that people that have a dream but not have the skills can still realize them e.g. a client might need skills like marketing and a Mentor can connect them with people that have that skill.
 
-Our product should make project planning easier, by providing a possibility for clients to create tasks and product backlogs, and make it possible for people with different skills to unite for a common goal.
+Our product should make project planning easier, by making it possible for people with different skills to unite for a common goal.
 As it aims to have more than just a peer to peer intervention it should be a change when compared to the traditional low level approach of Time Banking, by helping business and enterprise startups, programs, events.
 
 Our product will make change inside Communities easier and possibly more far-reaching.
 
 The project will be developed in the client’s own website, made in Wordpress, and will have to send information to the CRM platform (Salesforce) being used by our client to store and visualize data regarding the teams and their “dreams”.
+
+***
+
+### Technological Architecture
+For the implementation of this project, since it will have to be integrated in the client’s system (Wordpress) and communicate with another platform (Salesforce) for database purposes, we will use the same technologies as these systems: 
+
+* PHP for general business logic and communication with Salesforce’s API. 
+* HTML5 and CSS3 for their increased capabilities in terms of accessibility, browser compatibility and user forms interface and validation. 
+
+### Logical architecture
+
+Our business logic is divided into three main modules. The first one: **Registration**, where we create the teams, the projects, define the leaders and select their skills. Then we have the **Team Management** module, here we can send invitations to other users to join the team, promote a team member to team leader or remove some member of the team. The last module, **Report**, is responsable for treating the information collected by the inumerous reports sent by the several teams, to be sent to the weaver (administrator). This way, he can be informed with the evolution of multiple projects, in a unified and practical manner.
 
 ### Project Team
 * Jéssica Namora
