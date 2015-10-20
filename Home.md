@@ -50,8 +50,8 @@ Our business logic is divided into three main modules. The first one: **Registra
 _Group - 5C_
 
 * Jéssica Namora - Scrum Master
-* Sara Silva - Surrogate Product Owner
-* Sara Paiva
+* Sara Paiva - Surrogate Product Owner
+* Sara Silva
 * Teresa Matos
 * Valter Silva
 
