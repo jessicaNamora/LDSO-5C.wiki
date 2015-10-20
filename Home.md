@@ -38,6 +38,10 @@ Our business logic is divided into three main modules. The first one: **Registra
 
 ![Logical architecture](http://i.imgur.com/qPMZe2d.png)
 
+### Key Design Decisions
+
+Given to the fact that we aren’t creating a system from the bottom up and we are only implementing new functionalities to the client’s existing system, we need to preserve and maintain the whole coesive design that was already assigned to the product.
+
 ***
 
 ### References
