@@ -1,6 +1,6 @@
 # Coding for Social Impact
 ## _Time 4 Cultural Innovation_ - LDSO Project
-![TBMW Logo](http://i.imgur.com/CJK3ZH6.png)
+![TBMW Logo](http://i.imgur.com/CJK3ZH6.png?2)
 ### Product Vision
 **Who's it for?**
 
