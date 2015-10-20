@@ -20,5 +20,6 @@ As it aims to have more than just a peer to peer intervention it should be a cha
 
 Our product will make change inside Communities easier and possibly more far-reaching.
 
+The project will be developed in the client’s own website, made in Wordpress, and will have to send information to the CRM platform (Salesforce) being used by our client to store and visualize data regarding the teams and their “dreams”.
 
 ***
