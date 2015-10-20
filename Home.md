@@ -1,7 +1,6 @@
 # Coding for Social Impact
 ## _Time 4 Cultural Innovation_ - LDSO Project
-.center[TEXT IN CENTER]
-![TMBW](http://i.imgur.com/CJK3ZH6.png)]
+<div style="text-align:center"><img src ="http://i.imgur.com/CJK3ZH6.png" /></div>
 ### Product Vision
 **Who's it for?**
 
