@@ -8,7 +8,7 @@ For anyone, regardless of technological and entrepreneurial knowledge, that feel
 
 **What is our mission?**
 
-The “Time 4 Cultural Innovation” is a product of social intervention that aims to help create and accomplish projects with the help of a mentor.
+The “Time 4 Cultural Innovation” is a product of social intervention that aims to help create and accomplish projects (dreams) with the help of a mentor.
 
 **How is it unique?**
 
