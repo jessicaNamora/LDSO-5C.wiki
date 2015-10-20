@@ -22,7 +22,7 @@ Our product will make change inside Communities easier and possibly more far-rea
 
 The project will be developed in the client’s own website, made in Wordpress, and will have to send information to the CRM platform (Salesforce) being used by our client to store and visualize data regarding the teams and their “dreams”.
 
-## Project Team
+### Project Team
 * Jéssica Namora
 * Sara Silva
 * Sara Paiva
