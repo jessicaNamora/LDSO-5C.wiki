@@ -34,8 +34,9 @@ For the implementation of this project, since it will have to be integrated in t
 Our business logic is divided into three main modules. The first one: **Registration**, where we create the teams, the projects, define the leaders and select their skills. Then we have the **Team Management** module, here we can send invitations to other users to join the team, promote a team member to team leader or remove some member of the team. The last module, **Report**, is responsable for treating the information collected by the inumerous reports sent by the several teams, to be sent to the weaver (administrator). This way, he can be informed with the evolution of multiple projects, in a unified and practical manner.
 
 ### Project Team
-* Jéssica Namora
-* Sara Silva
+Group - 5C
+* Jéssica Namora - Scrum Master
+* Sara Silva - Surrogate Product Owner
 * Sara Paiva
 * Teresa Matos
 * Valter Silva
