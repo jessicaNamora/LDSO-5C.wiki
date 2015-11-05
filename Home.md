@@ -21,7 +21,8 @@ Our product will make change inside Communities easier and possibly more far-rea
 
 **How will it be developed?**
 
-The project will be developed in the client’s own website, made in Wordpress, and will have to send information to the CRM platform (Salesforce) being used by our client to store and visualize data regarding the teams and their “dreams”.
+The project will consist of two parts: One part is to be developed in the client’s own website, made in Wordpress, and will have to send information to the CRM platform (Salesforce) being used by our client to store and visualize data regarding the teams and their “dreams”. 
+The second part is a platform for "dream" management, made from scratch, that should have a clear and easy to use interface and allow for the "dream teams" to organize their dreams.
 
 ***
 
@@ -40,7 +41,7 @@ Our business logic is divided into three main modules. The first one: **Registra
 
 ### Key Design Decisions
 
-Given to the fact that we aren’t creating a system from the bottom up and we are only implementing new functionalities to the client’s existing system, we need to preserve and maintain the whole coesive design that was already assigned to the product.
+For the part of the project that we aren’t creating from the bottom up, since we are only implementing new functionalities to the client’s existing system, we need to preserve and maintain the whole coesive design that was already assigned to the product.
 
 ***
 
