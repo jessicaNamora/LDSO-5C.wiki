@@ -1,3 +1,0 @@
-Sprint Review
-
-___
