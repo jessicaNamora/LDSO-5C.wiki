@@ -1,10 +1,12 @@
- What did we do?
+ ### Sprint Retrospective
+
+* **What did we do?**
 
 
 
-What were the difficulties encountered?
+* **What were the difficulties encountered?**
 
 
 
 
-How to improve for the next sprint?
+* **How to improve for the next sprint?**
