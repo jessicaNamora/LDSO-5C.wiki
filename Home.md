@@ -54,6 +54,10 @@ For the part of the project that we aren’t creating from the bottom up, since 
 
 ![](https://scontent-mxp1-1.xx.fbcdn.net/hphotos-xlp1/v/t1.0-9/12509128_215878095414304_8349987931771178818_n.jpg?oh=3bde15cdddae165504d7797b6035dbaf&oe=5748F08D)
 
+### Promotional Video
+
+https://www.youtube.com/watch?v=-VvSSsXI_so
+
 ***
 
 ### References
