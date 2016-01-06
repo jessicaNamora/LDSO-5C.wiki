@@ -49,10 +49,12 @@ As an addional functionality, the Mentor will have access to all dreams and team
 
 For the part of the project that we aren’t creating from the bottom up, since we are only implementing new functionalities to the client’s existing system, we need to preserve and maintain the whole coesive design that was already assigned to the product.
 
-***
 
 ### Promotional Flyer
 
+![](https://scontent-mxp1-1.xx.fbcdn.net/hphotos-xlp1/v/t1.0-9/12509128_215878095414304_8349987931771178818_n.jpg?oh=3bde15cdddae165504d7797b6035dbaf&oe=5748F08D)
+
+***
 
 ### References
 
