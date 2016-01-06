@@ -1,5 +1,5 @@
-# Coding for Social Impact
-## _Time 4 Cultural Innovation_ - LDSO Project
+# Coding for Social Impact - LDSO 2015/2016
+## _Time 4 Cultural Innovation_ (Group 5C)
 ![TBMW Logo](http://i.imgur.com/CJK3ZH6.png?2)
 ### Product Vision
 **Who's it for?**
@@ -31,13 +31,19 @@ The second part is a platform for "dream" management, made from scratch, that sh
 For the implementation of this project, since it will have to be integrated in the client’s system (Wordpress) and communicate with another platform (Salesforce) for database purposes, we will use the same technologies as these systems: 
 
 * PHP for general business logic and communication with Salesforce’s API. 
-* HTML5 and CSS3 for their increased capabilities in terms of accessibility, browser compatibility and user forms interface and validation. 
+* HTML5 and CSS3 for their increased capabilities in terms of accessibility, browser compatibility and user forms interface and validation.
+
+Regarding the dream management platform, the following technologies will be used:
+* HTML5 and CSS3
+* Javascript (including jQuery and AJAX)
+* Django
 
 ### Logical Architecture
 
-Our business logic is divided into three main modules. The first one: **Registration**, where we create the teams, the projects, define the leaders and select their skills. Then we have the **Team Management** module, here we can send invitations to other users to join the team, promote a team member to team leader or remove some member of the team. The last module, **Report**, is responsable for treating the information collected by the inumerous reports sent by the several teams, to be sent to the weaver (administrator). This way, he can be informed with the evolution of multiple projects, in a unified and practical manner.
+Our business logic for the dream management platform is divided into three main modules. The first one: **Profile**, where we members can change their personal information, view their messages and contact the Mentor. Then we have the **Team Management** module, here we can create teams, send invitations to other users to join the team, promote a team member to team leader or remove some member of the team. The last module, **Dream Management**, is related to the ability to create new dreams and visualize and manage project tasks. 
+As an addional functionality, the Mentor will have access to all dreams and teams and a special page with a short compilation of various statistics. This way, the Mentor can be informed with the evolution of multiple projects, in a unified and practical manner.
 
-![Logical architecture](http://i.imgur.com/qPMZe2d.png)
+![Logical architecture](http://i.imgur.com/ztbhoWt.png)
 
 ### Key Design Decisions
 
@@ -47,9 +53,9 @@ For the part of the project that we aren’t creating from the bottom up, since 
 
 ### References
 
-* Salesforce Website - http://www.salesforce.com
-* TimeBank Mahoning Watershed - http://tbmw.org
-* Ioby - https://www.ioby.org
+* [Salesforce Website](http://www.salesforce.com)
+* [TimeBank Mahoning Watershed](http://tbmw.org)
+* [Ioby](https://www.ioby.org)
 
 ### Project Team
 _Group - 5C_
